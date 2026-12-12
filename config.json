@@ -1,0 +1,38 @@
+{
+  "negocio": "La Fuente de Milanesas",
+  "ancho_ticket": 32,
+  "items": [
+    {"codigo": "01", "nombre": "Fuente peceto", "monto": 45000, "subitems": ["01", "02"], "propiedades": ["tiene_subitem"]},
+    {"codigo": "02", "nombre": "Fuente suprema", "monto": 30000, "subitems": ["01", "02"], "propiedades": ["tiene_subitem"]},
+    {"codigo": "03", "nombre": "Fuente merluza", "monto": 30000, "subitems": ["01", "02"], "propiedades": ["tiene_subitem"]},
+    {"codigo": "04", "nombre": "1/2 peceto", "monto": 25000, "subitems": ["01", "02"], "propiedades": ["tiene_subitem"]},
+    {"codigo": "05", "nombre": "1/2 suprema", "monto": 20000, "subitems": ["01", "02"], "propiedades": ["tiene_subitem"]},
+    {"codigo": "06", "nombre": "1/2 merluza", "monto": 20000, "subitems": ["01", "02"], "propiedades": ["tiene_subitem"]},
+    {"codigo": "07", "nombre": "Ind. peceto", "monto": 18000, "subitems": ["01", "02"], "propiedades": ["tiene_subitem"]},
+    {"codigo": "08", "nombre": "Ind. suprema", "monto": 12000, "subitems": ["01", "02"], "propiedades": ["tiene_subitem"]},
+    {"codigo": "09", "nombre": "Ind. merluza", "monto": 12000, "subitems": ["01", "02"], "propiedades": ["tiene_subitem"]},
+    {"codigo": "10", "nombre": "XL suprema", "monto": 12000, "subitems": [], "propiedades": []},
+    {"codigo": "11", "nombre": "XL Peceto", "monto": 18000, "subitems": [], "propiedades": []},
+    {"codigo": "12", "nombre": "Super suprema", "monto": 9000, "subitems": [], "propiedades": []},
+    {"codigo": "13", "nombre": "Super peceto", "monto": 12000, "subitems": [], "propiedades": []},
+    {"codigo": "14", "nombre": "Napo suprema", "monto": 15000, "subitems": [], "propiedades": []},
+    {"codigo": "15", "nombre": "Napo peceto", "monto": 18000, "subitems": [], "propiedades": []}
+  ],
+  "subitems": [
+    {"codigo": "01", "nombre": "Papas fritas"},
+    {"codigo": "02", "nombre": "Ensalada"}
+  ],
+  "grupos": [
+    {"nombre": "Fuentes", "items": ["01", "02", "03"]},
+    {"nombre": "1/2 Fuentes", "items": ["04", "05", "06"]},
+    {"nombre": "Individuales", "items": ["07", "08", "09"]},
+    {"nombre": "Sandwichs", "items": ["10", "11", "12", "13"]},
+    {"nombre": "Napolitanas", "items": ["14", "15"]}
+  ],
+  "tipos_venta": [
+    {"codigo": "01", "nombre": "envio"},
+    {"codigo": "02", "nombre": "retiro", "por_defecto": true},
+    {"codigo": "03", "nombre": "peya"},
+    {"codigo": "04", "nombre": "meli"}
+  ]
+}
